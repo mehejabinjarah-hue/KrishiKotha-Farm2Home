@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" fill="#F5F2E8"/>
+  <circle cx="200" cy="112" r="34" fill="#245C3A" fill-opacity="0.14"/>
+  <path d="M148 210C148 181.281 171.281 158 200 158C228.719 158 252 181.281 252 210" fill="#245C3A" fill-opacity="0.12"/>
+  <circle cx="200" cy="108" r="18" stroke="#245C3A" stroke-width="3"/>
+  <path d="M166 202C169 182 183 170 200 170C217 170 231 182 234 202" stroke="#245C3A" stroke-width="3" stroke-linecap="round"/>
+  <text x="200" y="242" text-anchor="middle" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="15" font-weight="600" fill="#245C3A">KrishiKotha Grower</text>
+  <text x="200" y="262" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#4E5951">Partner farmer portrait</text>
+</svg>

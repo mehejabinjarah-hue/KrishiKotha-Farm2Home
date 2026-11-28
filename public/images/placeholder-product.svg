@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" fill="#F5F2E8"/>
+  <circle cx="200" cy="126" r="52" fill="#245C3A" fill-opacity="0.08"/>
+  <path d="M226 102C204 102 188 114 186 138C198 138 212 130 220 117C211 122 202 128 196 135" stroke="#245C3A" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M182 146L194 134" stroke="#8BBF67" stroke-width="3.5" stroke-linecap="round"/>
+  <text x="200" y="206" text-anchor="middle" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="16" font-weight="600" fill="#245C3A">KrishiKotha • কৃষিকথা</text>
+  <text x="200" y="228" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#4E5951">Farm-fresh produce photo awaiting upload</text>
+</svg>
